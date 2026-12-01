@@ -2,6 +2,16 @@
 
 All notable changes to `laravel-specification-pattern` will be documented in this file.
 
+## [v3.2.0] - 2026-12-01
+
+### Added
+
+- Support for PHP 8.6.
+
+### Removed
+
+- Support for PHP 8.2.
+
 ## [v3.1.0] - 2026-03-23
 
 ### Added
@@ -117,6 +127,7 @@ All notable changes to `laravel-specification-pattern` will be documented in thi
 
 - initial release
 
+[v3.2.0]: https://github.com/maartenpaauw/laravel-specification-pattern/compare/v3.1.0...v3.2.0
 [v3.1.0]: https://github.com/maartenpaauw/laravel-specification-pattern/compare/v3.0.1...v3.1.0
 [v3.0.1]: https://github.com/maartenpaauw/laravel-specification-pattern/compare/v3.0.0...v3.0.1
 [v3.0.0]: https://github.com/maartenpaauw/laravel-specification-pattern/compare/v2.8.0...v3.0.0
