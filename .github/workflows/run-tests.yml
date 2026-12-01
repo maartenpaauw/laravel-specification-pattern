@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         php: [8.6, 8.5, 8.4, 8.3]
         laravel: [13.*, 12.*]
